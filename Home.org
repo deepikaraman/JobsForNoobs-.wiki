@@ -1,0 +1,43 @@
+Welcome to the JobsForNoobs- wiki!
+
+*Team members *
+Deepika Raman (Business Strategist)
+Sai Veerya Mahadevan (Front end Developer)
+Varna Suresh (Back end Developer)
+
+*Pitch :*
+We are aiming to develop a platform where college students can find simple jobs to do in their free time to secure their own allowance. The model essentially involves matching the client needs and the student availability with the domain.  It's like tinder without the perks, like monster.com without the quirks.
+
+Logs:
+
+*12:30 *
+The pitching session just ended with each team putting forward a winning idea. Each idea radically different from the other and seeming improbable in the given 32 hours. True to our idea we behaved like a bunch of noobs and put up a presentation in 5 minutes and managed to sneak in, what we thought was a decent pitch. The mentors were divided in their reception of the idea. A few concerns were cited and a few suggestion were put forth, which we look forward to overcome and implement respectively. Currently having a nervous meltdown because we really do feel like noobs stuck with competitors who’ve had previous experience in the field or a more thorough model.
+
+*1:30*
+The mentors stop by our table to look into our modules.
+They ask what platform we’re using.
+We say Wordpress.
+*Awkward judgmental silence
+Fleeting look of skepticism from the mentor.
+Good luck he says and walks away.
+We realize we should be concerned, but the hunger doesn’t leave much room for new thinkking and a backup plan.
+
+
+*2:30*
+5 pizzas and 3 other skeptical mentors later:
+The hunger is satiated and there is now room to think.
+The original plan was to work on Wordpress and edit it to suit our requirements. The team has decided to take the plunge and dive into untested waters of Laravel and Bootstrap to build the site from scratch.
+
+*3:30*
+It's 3:30 and the air is dense with nerves. 
+6 hours  down and not a line of code typed in.
+It's the battle of suggestions.
+Are we going to give in to the sweet temptations of Wordpress and take the easy way out?
+Or will we start from scratch and hope to see it through?
+How many Redbulls does it take for the wings to materialize?
+Questions, questions questions...
+Also Jaydeep Hable is unimpressed by all this noob in the air and suggest we rename it.
+Also the amount of detail expected in the business module has just been illustrated, and the seriousness of the task has hit the business strategist hard, much harder than three cans of Redbull.
+
+
+
