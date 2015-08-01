@@ -39,5 +39,22 @@ Questions, questions questions...
 Also Jaydeep Hable is unimpressed by all this noob in the air and suggest we rename it.
 Also the amount of detail expected in the business module has just been illustrated, and the seriousness of the task has hit the business strategist hard, much harder than three cans of Redbull.
 
+*4:30*
+EVERYTHING IS IN SHAMBLES!!!!!!
+We realize that there is already an existing version of the app called doparttime.com  which already offers most of our services.
+A sudden death situation where we could either improvise on our ideas or succumb to the all to easier option of calling it quits.
+Not wanting to succumb to the noob alternative, we decide to trudge forward. 
+The strategist comes up with a set of differences in the features offered by the two platforms.
+A bunch of remedies were put forth to the mentors, Halbe and Senthil who seemed quite happy with our alternatives, and also gave in valuable input.
+A consensus was reached to make the platform a two way portal where the employer can post jobs and the student can post requests, thereby bringing in a feature that we hope no other venture has already accomplished. The site will also feature options to select the radius of the domain in which the student is ready to work for, which can widen horizons. Similarly we are looking to rope in a few other innovations that the other site doesn't offer. 
+Maybe there is still hope.
 
+*5:30*
+A session was conducted on writing business modules.
+The strategist gets to chill while the developers pour over several pages of php codes.
+An overall uneventful hour.
+the supplement of redbull is wearing off.
 
+*6:30*
+After 6 hours of using Laravel, the back-end developers decides to call it quits. She now resorts to cakephp which we hope will be a piece of cake. The front-end developer spits out her overly sugared coffee in disbelief, the team tries to laugh it off, but then realizes that this would mean that no one got even an iota of sleep.
+The startup reality hits us hard.
