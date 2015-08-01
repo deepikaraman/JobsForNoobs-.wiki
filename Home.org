@@ -20,7 +20,7 @@ We say Wordpress.
 *Awkward judgmental silence
 Fleeting look of skepticism from the mentor.
 Good luck he says and walks away.
-We realize we should be concerned, but the hunger doesn’t leave much room for new thinkking and a backup plan.
+We realize we should be concerned, but the hunger doesn’t leave much room for new thinking and a backup plan.
 
 
 *2:30*
@@ -53,8 +53,27 @@ Maybe there is still hope.
 A session was conducted on writing business modules.
 The strategist gets to chill while the developers pour over several pages of php codes.
 An overall uneventful hour.
-the supplement of redbull is wearing off.
+The supplement of Redbull is wearing off.
 
 *6:30*
 After 6 hours of using Laravel, the back-end developers decides to call it quits. She now resorts to cakephp which we hope will be a piece of cake. The front-end developer spits out her overly sugared coffee in disbelief, the team tries to laugh it off, but then realizes that this would mean that no one got even an iota of sleep.
 The startup reality hits us hard.
+
+*7:30*
+The unnecessary spice of the SSN canteen food promises to keep us up for the remainder of the night.
+The user interface is at its initial stages, talks still continue on the various features to be incorporated into the site. 
+A raw working model is decided upon and the front end developer seems pretty hooked. 
+The back end developer still seems lost in the ocean of cakephp (or laravel), we aren't sure, she seems to hae lost the ability to communicate. 
+The content for the site is being penned down and logos are being designed.
+
+*8:30*
+A sudden turn of events.
+The elusive Laravel has begun to yield returns. The mentor seems more surprised than the team, and quickly leaves before the all too unreliable PHP building forum crashes again. The team hopes this magical return of this transitory forum is here to stay.
+The UI is coming together quite well and so is the content.
+
+*9:30*
+Who knew coming up with a name could be so hard?
+The team raids the internet to come up with abstract sounding names that seem to suggest that our idea is more novel than it appears, but all the cool names are already taken.
+The databases are being setup and the logos are coming together nicely. 
+
+
