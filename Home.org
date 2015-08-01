@@ -8,9 +8,9 @@ Varna Suresh (Back end Developer)
 *Pitch :*
 We are aiming to develop a platform where college students can find simple jobs to do in their free time to secure their own allowance. The model essentially involves matching the client needs and the student availability with the domain.  It's like tinder without the perks, like monster.com without the quirks.
 
-Logs:
+*Logs:*
 
-*12:30 *
+*12:30*
 The pitching session just ended with each team putting forward a winning idea. Each idea radically different from the other and seeming improbable in the given 32 hours. True to our idea we behaved like a bunch of noobs and put up a presentation in 5 minutes and managed to sneak in, what we thought was a decent pitch. The mentors were divided in their reception of the idea. A few concerns were cited and a few suggestion were put forth, which we look forward to overcome and implement respectively. Currently having a nervous meltdown because we really do feel like noobs stuck with competitors who’ve had previous experience in the field or a more thorough model.
 
 *1:30*
