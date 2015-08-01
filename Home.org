@@ -76,4 +76,10 @@ Who knew coming up with a name could be so hard?
 The team raids the internet to come up with abstract sounding names that seem to suggest that our idea is more novel than it appears, but all the cool names are already taken.
 The databases are being setup and the logos are coming together nicely. 
 
+*10:30*
+3 Redbulls and 6 coffees later.
+Laravel has a love hate relationship with the team. The back end developer is forgetting to human. 
+The UI has turned out to be more extensive than anticipate. 
+With very few minutes left in the library we flood our browsers with tabs in hopes of caching enough information to see us through the night. 
+The business module is yet to be started and concerns are being raised.
 
