@@ -107,5 +107,6 @@ We hike our way back to civilization. The weather seems to mirror the spirits. A
 
 *6:30*
 After some air conditioning and caffeine in the system the developers get back to the task at hand. New column ideas pop up which the team hopes to integrate into the UI. The back end development seems to progress real slow, and the business model is yet to be started. One of the teams decided to call it quits.  Looks like the time to be succumbing under pressure.
+
 *7:30*
 <back-end developer>Trying to get the match feature(the most important functionality?) between an employer and employee to work. Truck loads of Html and php racing through the runnels of the brain on parallel tracks, without any concern whatsoever for the person housing the race without any sleep for the last 783468392 hours.All the best to common sense to make its way through the traffic.
