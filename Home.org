@@ -109,4 +109,21 @@ We hike our way back to civilization. The weather seems to mirror the spirits. A
 After some air conditioning and caffeine in the system the developers get back to the task at hand. New column ideas pop up which the team hopes to integrate into the UI. The back end development seems to progress real slow, and the business model is yet to be started. One of the teams decided to call it quits.  Looks like the time to be succumbing under pressure.
 
 *7:30*
-<back-end developer>Trying to get the match feature(the most important functionality?) between an employer and employee to work. Truck loads of Html and php racing through the runnels of the brain on parallel tracks, without any concern whatsoever for the person housing the race without any sleep for the last 783468392 hours.All the best to common sense to make its way through the traffic.
+<back-end developer guest log> Trying to get the match feature(the most important functionality?) between an employer and employee to work. Truck loads of Html and php racing through the tunnels of the brain on parallel tracks, without any concern whatsoever for the person housing the race without any sleep for the last 783468392 hours.All the best to common sense to make its way through the traffic.
+
+*8:30*
+The front end developer shows signs of OCD. She doesn't stop cleaning. The back end developer is trying to make ammends, the unyielding php platform seems to have broken her resolve. She switches to UI looking for a change of flavor. The business module gets a shaky sketch over this hour, as the business strategist is now powered by sugared water ill disguised as coffee.
+
+*9:30*
+The Sangeetha pongal and sambar puts us in a trance, we seem to sleep as we stand. PHP seems to hate us with a passion, twenty hours battle still prolongs. There are snacks being offered as bribes for Logo design. A small pack of Sunfeast biscuits convinces people to sit down and help.
+
+*10:30*
+The queue has come together but looks pretty dreadful, so we're sticking to societal stereotyping of a pretty website and looking to straighten out the glitches. The final pitch is being frantically compiled into a ppt.
+
+
+*11:30*
+We've made our queue succumb to peer pressure and forced it to look pretty. The UI is getting a whole bunch of new features. The developers bully the strategist to write content for the site.
+
+*12:30*
+ALL HELL HAS BROKEN LOSE!!! Everybody is working on auto pilot. Too much to do in too little time.
+
