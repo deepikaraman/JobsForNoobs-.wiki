@@ -80,6 +80,20 @@ The databases are being setup and the logos are coming together nicely.
 3 Redbulls and 6 coffees later.
 Laravel has a love hate relationship with the team. The back end developer is forgetting to human. 
 The UI has turned out to be more extensive than anticipate. 
-With very few minutes left in the library we flood our browsers with tabs in hopes of caching enough information to see us through the night. 
+Stores food is being sold 'At MRP' in the stores for us nocturnal beings. Should this be another noob activity on our site.
 The business module is yet to be started and concerns are being raised.
 
+*11:30*
+We max out the number of tabs that can be used on our browsers in an attempt to cache all the necessary information that we will require in our 4 hours to be spent at the hostel. The UI is nearing completion with only content left to be filled in. The Laravel plays its role as the fleeting mistress with impeccable finesse, that leaves the audience frustrated. (Yes, the situation is so dire that the team has been reduced to mere spectators to the Laravel forum's whims.)  The mentors try to help but the platform has a mind of its own.
+
+*12:30*
+Congratulations to the fellow drenched participants, victims of several generations of oppression and miscommunication. Owing to some severely narrow minded view points, the female participants were forced to retreat to the ladies hostel. As if losing out on already unstable WiFi wasn't bad enough, a stretch of flooded roads awaited our walk to the hostel. The 32 hour start up was for off our minds for once since we were too busy grumbling about the state of things, or trying to capture a lightning selfie. After more annoying procedures we finally make it to the musty rooms.
+
+*1:30*
+Guest log by the Front head developer 
+
+*2:30*
+The tiredness is starting to show. The exchanges inside the team are growing shorter and shorter. But suddenly the room erupts in conversation. Something as simple as filling in fake names  for the tables has everyone in splits. We are joined by the organizers who try their best to provide us with a hot spot(which is spent more on stalking people on Facebook rather than address the steadily growing non functionality of our site. Slowly we do not seem to know if we are laughing at the seemingly unfunny conversation or at the rock bottom that we've hit.
+
+*3:30*
+We've given up on the hotspot and retreated to our rooms. 14 hours left and there is still so much to do .The sleeping strategist of team 7 adds salt to the wound. The front end developer decides to pitch in with some PHP support so as to see if the idea could still materialize. The strategist can hear her brain activity flat-lining and realizes that the module isn't going too well. The strategist decides to retire and try her luck in the morning. (that is if she wakes up) The developers made a tiny table work in the hour that passed, but the indifference to this little feat is a little disconcerting.
