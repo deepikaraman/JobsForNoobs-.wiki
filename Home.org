@@ -97,3 +97,13 @@ The tiredness is starting to show. The exchanges inside the team are growing sho
 
 *3:30*
 We've given up on the hotspot and retreated to our rooms. 14 hours left and there is still so much to do .The sleeping strategist of team 7 adds salt to the wound. The front end developer decides to pitch in with some PHP support so as to see if the idea could still materialize. The strategist can hear her brain activity flat-lining and realizes that the module isn't going too well. The strategist decides to retire and try her luck in the morning. (that is if she wakes up) The developers made a tiny table work in the hour that passed, but the indifference to this little feat is a little disconcerting.
+
+*4:30*
+The hostel lady proves to be a more difficult bug than the ones that have arisen in the back end. We waste some good time being grumpy about our college. There is no fight left in us to think of how the game plan for the website is going to phase out. The spirits seem to have plunged an all time low all around, whether from the exhaustion or the lack of motivation one can’t tell.
+
+
+*5:30*
+We hike our way back to civilization. The weather seems to mirror the spirits. All dark and gloomy. Two hours wasted in transit.
+
+*6:30*
+After some air conditioning and caffeine in the system the developers get back to the task at hand. New column ideas pop up which the team hopes to integrate into the UI. The back end development seems to progress real slow, and the business model is yet to be started. One of the teams decided to call it quits.  Looks like the time to be succumbing under pressure.
