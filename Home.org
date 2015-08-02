@@ -10,10 +10,10 @@ We are aiming to develop a platform where college students can find simple jobs 
 
 *Logs:*
 
-*12:30*
+*12:30pm*
 The pitching session just ended with each team putting forward a winning idea. Each idea radically different from the other and seeming improbable in the given 32 hours. True to our idea we behaved like a bunch of noobs and put up a presentation in 5 minutes and managed to sneak in, what we thought was a decent pitch. The mentors were divided in their reception of the idea. A few concerns were cited and a few suggestion were put forth, which we look forward to overcome and implement respectively. Currently having a nervous meltdown because we really do feel like noobs stuck with competitors who’ve had previous experience in the field or a more thorough model.
 
-*1:30*
+*1:30pm*
 The mentors stop by our table to look into our modules.
 They ask what platform we’re using.
 We say Wordpress.
@@ -23,12 +23,12 @@ Good luck he says and walks away.
 We realize we should be concerned, but the hunger doesn’t leave much room for new thinking and a backup plan.
 
 
-*2:30*
+*2:30pm*
 5 pizzas and 3 other skeptical mentors later:
 The hunger is satiated and there is now room to think.
 The original plan was to work on Wordpress and edit it to suit our requirements. The team has decided to take the plunge and dive into untested waters of Laravel and Bootstrap to build the site from scratch.
 
-*3:30*
+*3:30pm*
 It's 3:30 and the air is dense with nerves. 
 6 hours  down and not a line of code typed in.
 It's the battle of suggestions.
@@ -39,7 +39,7 @@ Questions, questions questions...
 Also Jaydeep Hable is unimpressed by all this noob in the air and suggest we rename it.
 Also the amount of detail expected in the business module has just been illustrated, and the seriousness of the task has hit the business strategist hard, much harder than three cans of Redbull.
 
-*4:30*
+*4:30pm*
 EVERYTHING IS IN SHAMBLES!!!!!!
 We realize that there is already an existing version of the app called doparttime.com  which already offers most of our services.
 A sudden death situation where we could either improvise on our ideas or succumb to the all to easier option of calling it quits.
@@ -49,7 +49,7 @@ A bunch of remedies were put forth to the mentors, Halbe and Senthil who seemed 
 A consensus was reached to make the platform a two way portal where the employer can post jobs and the student can post requests, thereby bringing in a feature that we hope no other venture has already accomplished. The site will also feature options to select the radius of the domain in which the student is ready to work for, which can widen horizons. Similarly we are looking to rope in a few other innovations that the other site doesn't offer. 
 Maybe there is still hope.
 
-*5:30*
+*5:30pm*
 A session was conducted on writing business modules.
 The strategist gets to chill while the developers pour over several pages of php codes.
 An overall uneventful hour.
