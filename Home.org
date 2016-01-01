@@ -11,14 +11,14 @@ We are aiming to develop a platform where college students can find simple jobs 
 *Logs:*
 
 *12:30pm*
-The pitching session just ended with each team putting forward a winning idea. Each idea radically different from the other and seeming improbable in the given 32 hours. True to our idea we behaved like a bunch of noobs and put up a presentation in 5 minutes and managed to sneak in, what we thought was a decent pitch. The mentors were divided in their reception of the idea. A few concerns were cited and a few suggestion were put forth, which we look forward to overcome and implement respectively. Currently having a nervous meltdown because we really do feel like noobs stuck with competitors who’ve had previous experience in the field or a more thorough model.
+The pitching session just ended with each team putting forward a winning idea. Each idea radically different from the other and seeming improbable in the given 32 hours. True to our idea we behaved like a bunch of noobs and put up a presentation in 5 minutes and managed to sneak in, what we thought was a decent pitch. The mentors were divided in their reception of the idea. A few concerns were cited and a few suggestion were put forth, which we look forward to overcome and implement respectively. Currently having a nervous meltdown because we really do feel like noobs stuck with competitors who’ve had previous experience in the field or at least a more thorough model.
 
 *1:30pm*
 The mentors stop by our table to look into our modules.
 They ask what platform we’re using.
 We say Wordpress.
-*Awkward judgmental silence
-Fleeting look of skepticism from the mentor.
+*Awkward judgmental silence. 
+*Fleeting look of skepticism from the mentor. 
 Good luck he says and walks away.
 We realize we should be concerned, but the hunger doesn’t leave much room for new thinking and a backup plan.
 
@@ -42,7 +42,7 @@ Also the amount of detail expected in the business module has just been illustra
 *4:30pm*
 EVERYTHING IS IN SHAMBLES!!!!!!
 We realize that there is already an existing version of the app called doparttime.com  which already offers most of our services.
-A sudden death situation where we could either improvise on our ideas or succumb to the all to easier option of calling it quits.
+A sudden death situation where we could either improvise on our ideas or succumb to the all too easier option of calling it quits.
 Not wanting to succumb to the noob alternative, we decide to trudge forward. 
 The strategist comes up with a set of differences in the features offered by the two platforms.
 A bunch of remedies were put forth to the mentors, Halbe and Senthil who seemed quite happy with our alternatives, and also gave in valuable input.
@@ -63,12 +63,12 @@ The startup reality hits us hard.
 The unnecessary spice of the SSN canteen food promises to keep us up for the remainder of the night.
 The user interface is at its initial stages, talks still continue on the various features to be incorporated into the site. 
 A raw working model is decided upon and the front end developer seems pretty hooked. 
-The back end developer still seems lost in the ocean of cakephp (or laravel), we aren't sure, she seems to hae lost the ability to communicate. 
+The back end developer still seems lost in the ocean of cakephp (or laravel), we aren't sure, she seems to have lost the ability to communicate. 
 The content for the site is being penned down and logos are being designed.
 
 *8:30pm*
 A sudden turn of events.
-The elusive Laravel has begun to yield returns. The mentor seems more surprised than the team, and quickly leaves before the all too unreliable PHP building forum crashes again. The team hopes this magical return of this transitory forum is here to stay.
+The elusive Laravel has begun to yield returns. The mentor seems more surprised than the team, and quickly leaves before the all too unreliable PHP building forum crashes again. The team hopes the magical return of this transitory forum is here to stay.
 The UI is coming together quite well and so is the content.
 
 *9:30pm*
@@ -79,8 +79,8 @@ The databases are being setup and the logos are coming together nicely.
 *10:30pm*
 3 Redbulls and 6 coffees later.
 Laravel has a love hate relationship with the team. The back end developer is forgetting to human. 
-The UI has turned out to be more extensive than anticipate. 
-Stores food is being sold 'At MRP' in the stores for us nocturnal beings. Should this be another noob activity on our site.
+The UI has turned out to be more extensive than anticipated. 
+Stores food is being sold 'At MRP' in the library for us nocturnal beings. Should this be another noob activity on our site.
 The business module is yet to be started and concerns are being raised.
 
 *11:30pm*
@@ -114,7 +114,7 @@ After some air conditioning and caffeine in the system the developers get back t
 <back-end developer guest log> Trying to get the match feature(the most important functionality?) between an employer and employee to work. Truck loads of Html and php racing through the runnels of the brain on parallel tracks, without any concern whatsoever for the person housing the race without any sleep for the last 783468392 hours.All the best to common sense to make its way through the traffic.
 
 *8:30(am)*
-The front end developer shows signs of OCD. She doesn't stop cleaning. The back end developer is trying to make ammends, the unyielding php platform seems to have broken her resolve. She switches to UI looking for a change of flavor. The business module gets a shaky sketch over this hour, as the business strategist is now powered by sugared water ill disguised as coffee.
+The front end developer shows signs of OCD. She doesn't stop cleaning. The back end developer is trying to make amends, the unyielding php platform seems to have broken her resolve. She switches to UI looking for a change of flavor. The business module gets a shaky sketch over this hour, as the business strategist is now powered by sugared water ill disguised as coffee.
 
 *9:30(am)*
 The Sangeetha pongal and sambar puts us in a trance, we seem to sleep as we stand. PHP seems to hate us with a passion, twenty hours battle still prolongs. There are snacks being offered as bribes for Logo design. A small pack of Sunfeast biscuits convinces people to sit down and help.
@@ -128,4 +128,7 @@ We've made our queue succumb to peer pressure and forced it to look pretty. The 
 
 *12:30(pm)*
 ALL HELL HAS BROKEN LOSE!!! Everybody is working on auto pilot. Too much to do in too little time.
+
+*post 32 hours*
+In all fairness THe team has never managed to have this much fun in a learning process till date. Thank you for the experience Lakshya!
 
